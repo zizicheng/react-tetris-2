@@ -1,0 +1,20 @@
+.shell {
+  width: 640px;
+  /* 1x 坐标系下的额外拉伸高度，用于窄长屏（h / w >= 1.5）补齐底部 */
+  padding-top: calc(var(--filling, 0) * 1px / 2 + 42px);
+  margin-top: calc(var(--filling, 0) * -1px / 2 - 480px);
+  height: calc(100% / var(--scale, 1));
+  transform: scale(var(--scale, 1));
+  margin-left: -320px;
+  margin-right: 0;
+  margin-bottom: 0;
+
+  box-shadow: 0 0 10px #fff inset;
+  border-radius: var(--rounded, 20px);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+
+  background-color: #efcc19;
+  box-sizing: border-box;
+}
